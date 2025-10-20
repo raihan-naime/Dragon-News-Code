@@ -6,8 +6,8 @@ const CategoryNews = () => {
   const [categoryNews, setCategoryNews] = useState([]);
   const { id } = useParams();
   const data = useLoaderData();
-    console.log(data, id);
-    console.log(categoryNews);
+    // console.log(data, id);
+    // console.log(categoryNews);
     
 
   useEffect(() => {

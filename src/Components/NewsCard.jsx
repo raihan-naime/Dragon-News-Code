@@ -2,16 +2,18 @@ import React from "react";
 import { FaEye, FaShareAlt } from "react-icons/fa";
 import { AiFillStar } from "react-icons/ai";
 import { PiBookmarkSimple } from "react-icons/pi";
+import { Link } from "react-router";
 
 const NewsCard = ({ news }) => {
   const {
+    id,
     title,
     author,
     rating,
     total_view,
     thumbnail_url,
     details,
-    tags,
+    
   } = news;
 
   return (
@@ -55,9 +57,9 @@ const NewsCard = ({ news }) => {
         {/* Details */}
         <p className="text-gray-700 text-sm">
           {details.slice(0, 200)}...
-          <span className="text-primary font-medium cursor-pointer hover:underline">
+          <Link to={`/news-details/${id}`} className="text-primary font-medium cursor-pointer hover:underline">
             Read More
-          </span>
+          </Link>
         </p>
       </div>
 
